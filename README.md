@@ -9,6 +9,7 @@ AI-powered application that converts natural language queries into SQL and retri
 This project demonstrates how Natural Language Processing (NLP) can be used to interact with structured databases without writing SQL manually.
 
 Users can simply type queries like:
+<img width="1071" height="704" alt="Screenshot 2026-03-17 150449" src="https://github.com/user-attachments/assets/202c12e2-c46b-4677-b2bd-f8e358b24c71" />
 
 > "What is salary of Dev?"
 
